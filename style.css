@@ -1,0 +1,65 @@
+body {
+    margin: 0px;
+}
+
+header {
+    background-color: #043873;
+    height: 92px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly
+}
+
+.logo {
+    color: yellow;
+    font-size: 50px;
+    font-weight: bold;
+
+}
+
+.nj {
+    color: white;
+    font-size: 20px;
+    font-weight: lighter;
+    text-decoration: overline;
+}
+
+.vj {
+    color: white;
+    font-size: 20px;
+    font-weight: lighter;
+    text-decoration: overline;
+    
+}
+
+.jp {
+    color: white;
+    font-size: 20px;
+    font-weight: lighter;
+    text-decoration: overline;
+    
+}
+
+.case {
+    color: white;
+    font-size: 20px;
+    font-weight: lighter;
+    text-decoration: overline;
+}
+
+img {
+    /* height: 750px; */ 
+    width: 100%;
+}
+
+.but {
+    color: darkgreen;
+    font-style: italic;
+    justify-content: space-evenly
+
+}
+
+#nav {
+     display: flex;
+     gap: 20px;
+}
